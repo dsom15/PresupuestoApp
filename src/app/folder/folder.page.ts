@@ -1,7 +1,7 @@
 import { Component, inject, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { IonHeader, IonToolbar, IonButtons, IonMenuButton, IonTitle, IonContent } from '@ionic/angular/standalone';
-
+import { PresupuestoComponent } from '../presupuesto/presupuesto.component';
 @Component({
   selector: 'app-folder',
   templateUrl: './folder.page.html',
